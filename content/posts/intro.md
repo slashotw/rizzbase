@@ -1,7 +1,7 @@
 ---
 title: "Rizzbase 是一款正體中文的超下頭土味情話資料庫"
 description: "The introduction post of your blog"
-thumbnail: "/images/posts/36a8dca4-47ab-4482-a003-56292201cd2e.jpeg"
+thumbnail: "/images/posts/3732d026-228d-450c-b593-e1bc3f7eb39b.jpeg"
 date: "2025-06-19"
 tags: []
 ---
